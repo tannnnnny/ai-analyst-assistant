@@ -1,0 +1,16 @@
+function,version,numbers,verified,unverified,unverified_list,bad_refs,seconds,no_refs,data_issue,confidence
+eda_payments,v1,12,10,2,69%; 0.36,4.0,0.0,,,
+eda_payments,v2,12,12,0,,0.0,0.0,,,
+eda_payments,v3,11,11,0,,0.0,0.0,,,
+eda_registrations,v1,20,19,1,61,6.0,0.5,,,
+eda_registrations,v2,15,10,5,20 квітня 2024 року; +300%; 20 квітня 2024 року; 30 квітня 2024 року; 20 квітня 2024 року,0.0,0.4,,,
+eda_registrations,v3,17,15,2,10 травня; 30 квітня 2024,0.0,0.4,,,
+hypotheses,v1,15,15,0,,13.0,25.2,0.0,,
+hypotheses,v2,42,42,0,,0.0,0.0,0.0,,
+hypotheses,v3,53,53,0,,0.0,0.0,0.0,,
+anomaly_dau,v1,6,6,0,,5.0,0.8,,False,high
+anomaly_dau,v2,19,18,1,2.5,0.0,0.7,,False,high
+anomaly_dau,v3,19,19,0,,0.0,0.8,,True,high
+summary,v1,14,14,0,,,0.0,,,
+summary,v2,14,12,2,"$1,300; 40%",,0.0,,,
+summary,v3,16,16,0,,,13.0,,,
